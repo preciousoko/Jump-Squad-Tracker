@@ -131,3 +131,9 @@ nav ul li a:hover {
     font-size: 0.95rem;
     color: #000000;
 }
+
+.gender-title {
+    text-align: center;
+    font-weight: 900;
+    font-size: 3rem;
+}
