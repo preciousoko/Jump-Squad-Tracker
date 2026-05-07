@@ -120,7 +120,7 @@ nav ul li a:hover {
 
 .year {
     font-size: 0.9rem;
-    color: #000000;
+    color: #FFD700;
     margin-bottom: 15px;
 }
 
@@ -132,8 +132,67 @@ nav ul li a:hover {
     color: #000000;
 }
 
+.gender-section {
+    padding: 20px 40px;
+}
+
 .gender-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: #800000;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #800000;
+    padding-bottom: 10px;
     text-align: center;
     font-weight: 900;
-    font-size: 3rem;
+}
+
+.no-athletes {
+    color: #555555;
+    font-size: 1rem;
+}
+
+.event-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: #800000;
+    margin: 20px 0 10px 0;
+    text-align: center;
+}
+
+.leaderboard-table {
+    width: 60%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.leaderboard-table th {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 12px 20px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.leaderboard-table td {
+    padding: 12px 20px;
+    text-align: center;
+    color: #cccccc;
+    border-bottom: 1px solid #333333;
+    font-size: 1rem;
+}
+
+.leaderboard-table tbody tr:first-child td {
+    color: #FFD700;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.leaderboard-table tbody tr:hover {
+    background-color: #2a2a2a;
 }
