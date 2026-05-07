@@ -196,3 +196,16 @@ nav ul li a:hover {
 .leaderboard-table tbody tr:hover {
     background-color: #2a2a2a;
 }
+
+body {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
