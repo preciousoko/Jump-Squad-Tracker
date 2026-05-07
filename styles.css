@@ -87,3 +87,47 @@ nav ul li a:hover {
     font-size: 0.95rem;
     color: #ffffff;
 }
+
+.athletes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px;
+    justify-content: center;
+}
+
+.athlete-card {
+    background-color: #800000;
+    color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+}
+
+.athlete-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: #FFD700;
+    margin-bottom: 10px;
+}
+
+.event {
+    font-size: 1rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.year {
+    font-size: 0.9rem;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.prs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 0.95rem;
+    color: #000000;
+}
